@@ -63,7 +63,7 @@ const int kBogusSwapInterval = INT_MAX;
 static void *l_gl4es = NULL;
 static void *l_egl = NULL;
 static void *l_gles = NULL;
-
+#include <EGL/egl.h>
 typedef void *(*t_glGetProcAddress)( const char * );
 typedef EGLBoolean (*t_eglBindAPI)(EGLenum api);
 typedef EGLBoolean (*t_eglInitialize)(EGLDisplay display, EGLint *major, EGLint *minor);
